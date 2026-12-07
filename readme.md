@@ -1,5 +1,5 @@
 # procutils
-Coreutils for Nagnu/System
+Utils for Nagnu/System
 
 ### How to Build from source?
 #### Build dependencies
@@ -8,7 +8,7 @@ make - for all
 nim (choosenim) - for nim project
 zig - for zig project
 ghc - for haskell project
-g++ - for cpp project
+clang - for cpp project
 fpc - for pascal project
 ```
 #### Commands
